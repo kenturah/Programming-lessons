@@ -1,0 +1,174 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "Purple/Teal CTAs",
+      "Inter font everywhere",
+      "Centered layouts",
+      "Gradient overload",
+      "Generic 'SaaS Blue'"
+    ]
+  },
+  "design_system": {
+    "theme_strategy": "Swiss & High-Contrast (Authority) + Organic Accents (Growth)",
+    "colors": {
+      "palette": {
+        "base": {
+          "white": "#FFFFFF",
+          "off_white": "#F8FAF8",
+          "subtle_grey": "#F3F4F6"
+        },
+        "primary": {
+          "deep_forest": "#064E3B",
+          "forest_hover": "#065F46",
+          "rich_black": "#022C22"
+        },
+        "accent": {
+          "electric_lime": "#84CC16",
+          "lime_hover": "#65A30D",
+          "alert_orange": "#F97316"
+        },
+        "text": {
+          "primary": "#111827",
+          "secondary": "#4B5563",
+          "muted": "#9CA3AF"
+        },
+        "border": {
+          "default": "#E5E7EB",
+          "active": "#064E3B"
+        }
+      },
+      "rules": [
+        "Never use pure black (#000000). Use #111827.",
+        "Primary color (#064E3B) is for BRANDING, not just buttons.",
+        "Accent color (#84CC16) is for CTAs and High-Value Actions.",
+        "Ensure 4.5:1 contrast for text.",
+        "NO transparent backgrounds on headers/overlays without blur/scrim."
+      ]
+    },
+    "typography": {
+      "strategy": "Old Money Tech (Serif Headings + Mono Data)",
+      "fonts": {
+        "headings": {
+          "family": "Playfair Display, serif",
+          "weights": ["600", "700"],
+          "usage": "Page titles, Section headers, Impact statements"
+        },
+        "body": {
+          "family": "Manrope, sans-serif",
+          "weights": ["400", "500"],
+          "usage": "General text, labels, inputs"
+        },
+        "data": {
+          "family": "JetBrains Mono, monospace",
+          "weights": ["400", "500"],
+          "usage": "Tax calculations, Currency figures, Tables"
+        }
+      },
+      "rules": [
+        "Headings > 32px must use tracking-tight.",
+        "Overlines must be Uppercase + tracking-widest.",
+        "Line height: tight for headers, relaxed for body."
+      ]
+    },
+    "spacing": {
+      "scale": "Tailwind Scale (p-1 to p-64)",
+      "philosophy": "Generous. Use 2-3x more spacing than typical.",
+      "grid_system": {
+        "dashboard": "Control Room Grid (Dense, Data-Heavy)",
+        "marketing": "Tetris Grid (Asymmetrical)"
+      },
+      "rules": [
+        "Containers with borders MUST have internal padding (p-6/p-8).",
+        "Mobile images max-h-[80vh]."
+      ]
+    },
+    "surfaces": {
+      "styles": [
+        {
+          "name": "The Tracing Beam",
+          "usage": "Active Tax Bracket Cards",
+          "css": "border-gradient-to-r from-lime-500 to-transparent"
+        },
+        {
+          "name": "Crystal Glass",
+          "usage": "Sticky Headers, Modals",
+          "css": "bg-white/80 backdrop-blur-xl border-b border-white/20"
+        },
+        {
+          "name": "Neumorphism (Crisp)",
+          "usage": "Input Fields, Calculator Toggles",
+          "css": "shadow-inner border border-gray-200 bg-gray-50"
+        }
+      ]
+    },
+    "motion": {
+      "library": "Framer Motion",
+      "required_animations": [
+        "Staggered entrance for list items",
+        "Smooth height transition for accordion/breakdowns",
+        "Hover lift for cards (-translate-y-1)"
+      ],
+      "rules": [
+        "NO 'transition: all'. Animate specific properties.",
+        "Respect prefers-reduced-motion."
+      ]
+    }
+  },
+  "components": {
+    "strategy": "Hybrid (Shadcn Logic + Custom Styling)",
+    "library_path": "/app/frontend/src/components/ui",
+    "customization_rules": [
+      "Override Shadcn 'h-9' fixed heights with 'h-auto' + padding.",
+      "Radius: rounded-none or rounded-sm for a 'Swiss' sharp look.",
+      "Inputs: Use 'Neumorphism' style (inner shadow)."
+    ],
+    "specific_components": {
+      "toast": "Sonner",
+      "datepicker": "Shadcn Calendar",
+      "dropdown": "Shadcn Dropdown Menu",
+      "charts": "Recharts (via Shadcn Charts)"
+    }
+  },
+  "assets": {
+    "icons": "Lucide React (Default) or Phosphor Icons (for dense dashboards)",
+    "images": [
+      {
+        "category": "context",
+        "url": "https://images.unsplash.com/photo-1765475467677-579353b25ce0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsYWdvcyUyMG5pZ2VyaWElMjBza3lsaW5lJTIwYnVzaW5lc3MlMjBkaXN0cmljdHxlbnwwfHx8fDE3NjczNjc1MjV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern Lagos Skyline - Use for Login/Hero Background with overlay",
+        "position": "Hero Background / Auth Page"
+      },
+      {
+        "category": "trust",
+        "url": "https://images.unsplash.com/photo-1573164574511-73c773193279?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwYnVzaW5lc3MlMjBwcm9mZXNzaW9uYWxzJTIwbWVldGluZyUyMG1vZGVybiUyMG9mZmljZXxlbnwwfHx8fDE3NjczNjc1Mjl8MA&ixlib=rb-4.1.0&q=85",
+        "description": "African Professionals - Use for 'About' or Empty State placeholder",
+        "position": "About Section / Team"
+      },
+      {
+        "category": "brand_pattern",
+        "url": "https://images.unsplash.com/photo-1676902683876-527e9816ae4e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwYWJzdHJhY3QlMjBncmVlbiUyMGZpbmFuY2UlMjBnZW9tZXRyeXxlbnwwfHx8fDE3NjczNjc1MzB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract Green Geometry - Use for Card Backgrounds or Sidebar texture",
+        "position": "Sidebar / Card Decor"
+      }
+    ]
+  },
+  "implementation_plan": {
+    "phases": [
+      "1. Setup Global Styles (Fonts, Colors in Tailwind)",
+      "2. Build Layout Shell (Sidebar, Header, Main Content Area)",
+      "3. Implement 'Wizard' Component for Income Entry",
+      "4. Build Tax Calculation Logic & Visualization (Charts)",
+      "5. Create Summary/Report Page"
+    ],
+    "universal_guidelines": [
+      "Avoid AI Slop: No generic centered layouts.",
+      "Dark colors look good independently, NO dark gradients.",
+      "Create depth with z-index and shadows.",
+      "NO 'transition: all'.",
+      "NO text-align: center on App container.",
+      "Use data-testid on ALL interactive elements."
+    ]
+  }
+}
